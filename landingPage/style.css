@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    margin-left: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    line-height: 1.6;/* melhor altura */
+    background-color: rgb(203, 206, 209);
+    color: #333;
+}   
+
+header{
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    background-image: url(../Espo.jpg);
+    background-position: center;
+    
+}
+
+section{
+    margin-left: 20px;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(146, 130, 130);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2{
+    color: #4CAF50;
+}
+
+ul{
+    list-style: none;
+}
